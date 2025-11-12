@@ -13,7 +13,7 @@ Este repositorio contiene el proyecto final desarrollado para el curso de Introd
 
 ## 🔗 Demo
 
-[Enlace al Calendario Interactivo] 
+file:///Users/kenny/Desktop/GIT_HUB%20(Final)/Introduccion-POO-IA-78521/index.html
 
 *Nota: Para ver el calendario, navegue a la carpeta `DemoPOD-javascript` y abra el archivo `index.html`.*
 
