@@ -1,2 +1,6 @@
-# POO-IA-78521
-Proyecto de clase para demostrar conceptos de POO con Java y una interfaz de calendario con JavaScript
+# Introduccion-POO-IA-78521
+
+Repo con material adicional al curso Introducción a la programación orientada a objetos con IA dictado en EducacionIT
+
+
+Se almacenará el los ejercios del curso
